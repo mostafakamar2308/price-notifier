@@ -1,4 +1,4 @@
-type Product = {
+export type Product = {
     url: string;
     price: string;
     name: string;
